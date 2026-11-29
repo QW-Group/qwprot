@@ -54,12 +54,12 @@ Foundation, Inc., 59 Temple Place - Suite 330, Boston, MA  02111-1307, USA.
 
 #ifdef PROTOCOL_VERSION_FTE2
 # define FTE_PEXT2_REPLACEMENTDELTAS	0x00000008	// FTE persistent entity/player deltas
-# ifdef WITH_SPEEX
+# if defined(WITH_SPEEX) || defined(WITH_VOICECHAT)
 #  ifdef USE_SDL_VOICE
 #    undef USE_SDL_VOICE
 #  endif // USE_SDL_VOICE
 #  define FTE_PEXT2_VOICECHAT			0x00000002
-# endif // WITH_SPEEX
+# endif // WITH_SPEEX || WITH_VOICECHAT
 #endif // PROTOCOL_VERSION_FTE2
 
 #ifdef PROTOCOL_VERSION_MVD1
